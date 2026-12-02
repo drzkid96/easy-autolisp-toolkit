@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EASYCREATE | EASY AUTOLISP TOOLKIT</title>
+<meta name="description" content="Free AutoLISP suites for everyday AutoCAD drafting, each with a guide and a one-file download.">
+<style>
+:root{--ink:#22221F;--chaparral:#2E563B;--manzanita:#6E2B3F;--ct:#CACFC1;--mt:#D8C5C2;--sand:#E2CBA0;--ground:#F6F1E7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Gill Sans MT","Gill Sans",Arial,sans-serif;color:var(--ink);background:var(--ground);line-height:1.5;font-size:17px}
+a{color:var(--manzanita)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+header.top{border-bottom:.75pt solid var(--ink);padding:16px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+header.top .wrap{display:flex;align-items:center;gap:12px;justify-content:space-between}
+header.top .brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+header.top nav a{margin-left:18px;color:var(--ink);text-decoration:none}
+.mark{display:inline-block;width:12px;height:12px;background:var(--manzanita)}
+h1,h2,h3{text-transform:uppercase;font-weight:400;margin:0}
+.hero{padding-top:68px;padding-bottom:52px}
+.hero h1{font-size:clamp(32px,6vw,60px);letter-spacing:.07em;line-height:1.1}
+.tag{margin-top:14px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--chaparral)}
+.lead{max-width:680px;margin-top:24px;font-size:20px}
+.cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;background:var(--ink);color:var(--ground);padding:13px 22px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+section.band{border-top:.75pt solid var(--ink);padding:44px 0}
+h2{font-size:22px;letter-spacing:.14em;color:var(--chaparral);margin-bottom:22px}
+h3{font-size:15px;letter-spacing:.16em;color:var(--manzanita);font-weight:700;margin:28px 0 10px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin:0;padding:0;list-style:none}
+.steps li{border-top:2px solid var(--chaparral);padding-top:12px;font-size:16px}
+.steps b{display:block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--manzanita);margin-bottom:4px}
+.suite{display:grid;grid-template-columns:56px 1fr 220px;gap:26px;padding:30px 0;border-top:1px solid var(--sand);align-items:start}
+.num{font-size:30px;color:var(--manzanita);letter-spacing:.06em;line-height:1.1}
+.suite h3{font-size:26px;letter-spacing:.1em;color:var(--ink);font-weight:400;margin:0}
+.sub{margin:2px 0 12px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--chaparral)}
+.suite p{margin:0 0 10px}
+.meta{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--chaparral)}
+.links{display:flex;flex-direction:column;gap:10px;padding-top:6px}
+.links a{font-size:12px;letter-spacing:.16em;font-weight:700;text-decoration:none;text-transform:uppercase;border-bottom:1px solid var(--manzanita);align-self:flex-start}
+.note{max-width:720px}
+ul.plain{padding-left:20px;max-width:760px}
+ul.plain li{margin-bottom:6px}
+ol.ex{padding-left:22px;max-width:760px}
+ol.ex li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;margin:0 0 8px;font-size:16px}
+th{background:var(--ink);color:var(--ground);text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:10px 12px;vertical-align:middle}
+td{padding:10px 12px;border-bottom:.5pt solid var(--sand);vertical-align:middle}
+td.cmd{font-weight:700;white-space:nowrap}
+td.al{font-size:14px;color:var(--chaparral);white-space:nowrap}
+.toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.toc a{text-decoration:none;border-bottom:1px solid var(--manzanita)}
+footer{border-top:.75pt solid var(--ink);padding:26px 0 60px;font-size:14px;letter-spacing:.04em}
+@media(max-width:820px){.steps{grid-template-columns:1fr 1fr}.suite{grid-template-columns:1fr}.num{display:none}td.al{white-space:normal}}
+@media(max-width:620px){.steps{grid-template-columns:1fr}table,tbody,tr,td{display:block;width:100%!important}thead{display:none}tr{border-bottom:.5pt solid var(--sand);padding:10px 0}td{border:0;padding:2px 0}td.cmd{white-space:normal;word-break:break-word}td.al:empty{display:none}td.al:before{content:"ALIASES  ";font-size:11px;letter-spacing:.14em;color:var(--manzanita)}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html"><span class="mark"></span><span>EASY AUTOLISP TOOLKIT</span></a>
+<nav><a href="../index.html#suites">SUITES</a><a href="../packages/EASY-AUTOLISP-TOOLKIT.zip">DOWNLOAD</a></nav></div></header>
+<main><div class="wrap hero"><h1>EASYCREATE</h1><div class="tag">GEOMETRY CREATION  ·  8 COMMANDS</div>
+<p class="lead">EASYCREATE draws repetitive construction linework from a couple of picks: cross-lines along a baseline, diagonal hatch marks, dashed copies of a line, and reverse curves.</p>
+<div class="cta"><a class="btn" href="../packages/EASYCREATE.zip">DOWNLOAD EASYCREATE</a><a class="btn alt" href="../lisp/EASYCREATE.lsp">VIEW SOURCE</a></div>
+<div class="toc"><a href="#lines">LINES</a><a href="#curves">CURVES</a><a href="#examples">EXAMPLES</a><a href="#uses">GOOD USES</a></div></div>
+<section class="band"><div class="wrap"><h2>LOAD IT</h2><ol class="steps">
+<li><b>1. DOWNLOAD</b>Get EASYCREATE.lsp or the package above.</li>
+<li><b>2. LOAD</b>Type APPLOAD, select the file, choose Load.</li>
+<li><b>3. RUN</b>Type EASYCREATE for the menu, or any command name.</li>
+<li><b>4. KEEP IT</b>Add the file to the Startup Suite to load it in every drawing.</li></ol></div></section>
+<section class="band"><div class="wrap"><h2>HOW IT WORKS</h2><ul class="plain"><li>GDL, GORE and PLDASH each have a settings command. Their settings are also one keystroke away at the first prompt: G for GDL and GORE, S for PLDASH.</li><li>GDL and GORE repeat until you press Enter or Esc.</li><li>RCURVE uses the X axis of the current UCS as the starting tangent. Set the UCS first, for example with CPLAN.</li></ul></div></section>
+<section class="band"><div class="wrap"><h2>COMMANDS</h2>
+<h3 id="lines">LINES</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">GDL</td><td class="al"></td><td>Places perpendicular cross-lines at set offsets along a two-point baseline, to the front, back or both, with optional markers at the picked points.</td></tr>
+<tr><td class="cmd">GDLCFG</td><td class="al"></td><td>Sets GDL direction, count, spacing, cross-line length, colors and markers.</td></tr>
+<tr><td class="cmd">GORE</td><td class="al"></td><td>Places diagonal marks at a set spacing along a two-point baseline, with a live preview. Marks can extend to the nearest edges.</td></tr>
+<tr><td class="cmd">GORECFG</td><td class="al"></td><td>Sets mark angle, length, spacing, extension and the minimum extension kept.</td></tr>
+<tr><td class="cmd">PLDASH</td><td class="al"></td><td>Cuts a polyline into separate dashes with a set dash and gap, centered on its length. The source is replaced.</td></tr>
+<tr><td class="cmd">PLDASHCFG</td><td class="al"></td><td>Sets the dash and gap lengths.</td></tr>
+<tr><td class="cmd">DWY</td><td class="al"></td><td>Matches pairs of parallel edge lines by direction and spacing, and draws an X between the opposite corners of each pair.</td></tr>
+</tbody></table>
+<h3 id="curves">CURVES</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">RCURVE</td><td class="al"></td><td>Draws a symmetrical reverse curve (S-curve) between two picked points as one polyline. The start tangent is the current UCS X axis; the radius is calculated.</td></tr>
+</tbody></table>
+</div></section>
+<section class="band" id="examples"><div class="wrap"><h2>EXAMPLES</h2>
+<h3>PLACE CROSS-LINES AT A FIXED SPACING</h3><ol class="ex"><li>Type GDLCFG and set the direction, count, spacing and length.</li><li>Type GDL and pick the start and end of the baseline. Repeat for other baselines, or press Enter to finish.</li></ol>
+<h3>DRAW A REVERSE CURVE</h3><ol class="ex"><li>Set the UCS so its X axis runs along the starting tangent, for example with CPLAN.</li><li>Type RCURVE and pick the start and end points. The S-curve is drawn as one polyline and its radius is reported.</li></ol>
+</div></section>
+<section class="band" id="uses"><div class="wrap"><h2>GOOD USES</h2><ul class="plain"><li>Lay out perpendicular cross-lines at fixed spacing along a corridor.</li><li>Hatch a painted median or island with diagonal marks that extend to its edges.</li><li>Cut a continuous line into evenly spaced dashes centered on its length.</li><li>Draw an S-curve between two offset tangents.</li><li>Flag every opening between pairs of edge lines with an X.</li></ul>
+<p class="note" style="margin-top:22px">Requires full AutoCAD for Windows. The commands use Visual LISP and ActiveX, which AutoCAD LT does not include. Try new commands on a copy of a drawing first.</p>
+<p style="margin-top:22px"><a href="../index.html#suites">BACK TO ALL SUITES</a></p></div></section></main>
+<footer><div class="wrap">Free to use, change and share. Public domain under the Unlicense, with no warranty. <a href="../LICENSE">LICENSE</a></div></footer>
+</body></html>

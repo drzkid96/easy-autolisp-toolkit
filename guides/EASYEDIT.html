@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EASYEDIT | EASY AUTOLISP TOOLKIT</title>
+<meta name="description" content="Free AutoLISP suites for everyday AutoCAD drafting, each with a guide and a one-file download.">
+<style>
+:root{--ink:#22221F;--chaparral:#2E563B;--manzanita:#6E2B3F;--ct:#CACFC1;--mt:#D8C5C2;--sand:#E2CBA0;--ground:#F6F1E7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Gill Sans MT","Gill Sans",Arial,sans-serif;color:var(--ink);background:var(--ground);line-height:1.5;font-size:17px}
+a{color:var(--manzanita)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+header.top{border-bottom:.75pt solid var(--ink);padding:16px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+header.top .wrap{display:flex;align-items:center;gap:12px;justify-content:space-between}
+header.top .brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+header.top nav a{margin-left:18px;color:var(--ink);text-decoration:none}
+.mark{display:inline-block;width:12px;height:12px;background:var(--manzanita)}
+h1,h2,h3{text-transform:uppercase;font-weight:400;margin:0}
+.hero{padding-top:68px;padding-bottom:52px}
+.hero h1{font-size:clamp(32px,6vw,60px);letter-spacing:.07em;line-height:1.1}
+.tag{margin-top:14px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--chaparral)}
+.lead{max-width:680px;margin-top:24px;font-size:20px}
+.cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;background:var(--ink);color:var(--ground);padding:13px 22px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+section.band{border-top:.75pt solid var(--ink);padding:44px 0}
+h2{font-size:22px;letter-spacing:.14em;color:var(--chaparral);margin-bottom:22px}
+h3{font-size:15px;letter-spacing:.16em;color:var(--manzanita);font-weight:700;margin:28px 0 10px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin:0;padding:0;list-style:none}
+.steps li{border-top:2px solid var(--chaparral);padding-top:12px;font-size:16px}
+.steps b{display:block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--manzanita);margin-bottom:4px}
+.suite{display:grid;grid-template-columns:56px 1fr 220px;gap:26px;padding:30px 0;border-top:1px solid var(--sand);align-items:start}
+.num{font-size:30px;color:var(--manzanita);letter-spacing:.06em;line-height:1.1}
+.suite h3{font-size:26px;letter-spacing:.1em;color:var(--ink);font-weight:400;margin:0}
+.sub{margin:2px 0 12px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--chaparral)}
+.suite p{margin:0 0 10px}
+.meta{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--chaparral)}
+.links{display:flex;flex-direction:column;gap:10px;padding-top:6px}
+.links a{font-size:12px;letter-spacing:.16em;font-weight:700;text-decoration:none;text-transform:uppercase;border-bottom:1px solid var(--manzanita);align-self:flex-start}
+.note{max-width:720px}
+ul.plain{padding-left:20px;max-width:760px}
+ul.plain li{margin-bottom:6px}
+ol.ex{padding-left:22px;max-width:760px}
+ol.ex li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;margin:0 0 8px;font-size:16px}
+th{background:var(--ink);color:var(--ground);text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:10px 12px;vertical-align:middle}
+td{padding:10px 12px;border-bottom:.5pt solid var(--sand);vertical-align:middle}
+td.cmd{font-weight:700;white-space:nowrap}
+td.al{font-size:14px;color:var(--chaparral);white-space:nowrap}
+.toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.toc a{text-decoration:none;border-bottom:1px solid var(--manzanita)}
+footer{border-top:.75pt solid var(--ink);padding:26px 0 60px;font-size:14px;letter-spacing:.04em}
+@media(max-width:820px){.steps{grid-template-columns:1fr 1fr}.suite{grid-template-columns:1fr}.num{display:none}td.al{white-space:normal}}
+@media(max-width:620px){.steps{grid-template-columns:1fr}table,tbody,tr,td{display:block;width:100%!important}thead{display:none}tr{border-bottom:.5pt solid var(--sand);padding:10px 0}td{border:0;padding:2px 0}td.cmd{white-space:normal;word-break:break-word}td.al:empty{display:none}td.al:before{content:"ALIASES  ";font-size:11px;letter-spacing:.14em;color:var(--manzanita)}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html"><span class="mark"></span><span>EASY AUTOLISP TOOLKIT</span></a>
+<nav><a href="../index.html#suites">SUITES</a><a href="../packages/EASY-AUTOLISP-TOOLKIT.zip">DOWNLOAD</a></nav></div></header>
+<main><div class="wrap hero"><h1>EASYEDIT</h1><div class="tag">GEOMETRY EDITING  ·  34 COMMANDS</div>
+<p class="lead">EASYEDIT covers the linework repairs and block chores that come up when drawings arrive messy: polylines that need breaking at corners or joining across gaps, lines to divide, and blocks to build cleanly on layer 0.</p>
+<div class="cta"><a class="btn" href="../packages/EASYEDIT.zip">DOWNLOAD EASYEDIT</a><a class="btn alt" href="../lisp/EASYEDIT.lsp">VIEW SOURCE</a></div>
+<div class="toc"><a href="#break">BREAK</a><a href="#join-and-reshape">JOIN AND RESHAPE</a><a href="#offset-and-outline">OFFSET AND OUTLINE</a><a href="#blocks">BLOCKS</a><a href="#examples">EXAMPLES</a><a href="#uses">GOOD USES</a></div></div>
+<section class="band"><div class="wrap"><h2>LOAD IT</h2><ol class="steps">
+<li><b>1. DOWNLOAD</b>Get EASYEDIT.lsp or the package above.</li>
+<li><b>2. LOAD</b>Type APPLOAD, select the file, choose Load.</li>
+<li><b>3. RUN</b>Type EASYEDIT for the menu, or any command name.</li>
+<li><b>4. KEEP IT</b>Add the file to the Startup Suite to load it in every drawing.</li></ol></div></section>
+<section class="band"><div class="wrap"><h2>HOW IT WORKS</h2><ul class="plain"><li>Break and join commands work on LINE, ARC and LWPOLYLINE objects. Old-style heavy polylines are rejected or skipped; use CONVERTPOLY or EXPLODE first.</li><li>Several commands have an inline settings gate: type S at the first prompt.</li><li>Each command runs as one undo step where practical. Try new commands on a copy of the drawing first.</li></ul></div></section>
+<section class="band"><div class="wrap"><h2>COMMANDS</h2>
+<h3 id="break">BREAK</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">BRKALL</td><td class="al">BRKA, BREAKALL</td><td>Breaks lines, arcs and polylines wherever they cross another object in the same selection.</td></tr>
+<tr><td class="cmd">BRKSPINE</td><td class="al">BRKSPN</td><td>Like BRKALL, but the longest object is never broken. It still cuts everything that crosses it.</td></tr>
+<tr><td class="cmd">BAC</td><td class="al"></td><td>Splits polylines at vertices forming a tight corner (91 degrees or less). Smooth joins stay intact.</td></tr>
+<tr><td class="cmd">BRKATANGLES</td><td class="al">BRKANG, BREAKATANGLES</td><td>Like BAC with an adjustable angle cutoff (default 150 degrees). Type S to change it.</td></tr>
+<tr><td class="cmd">CURVEBREAK</td><td class="al">CRVBRK</td><td>Splits polylines where a straight run meets a curved run.</td></tr>
+<tr><td class="cmd">SUPERBREAK</td><td class="al">SUPBRK</td><td>Runs BRKATANGLES and then BRKALL on the same selection.</td></tr>
+<tr><td class="cmd">PLSPLIT</td><td class="al"></td><td>Breaks polylines at every vertex, keeping each piece as a polyline with its curve intact.</td></tr>
+<tr><td class="cmd">PLNSPLIT</td><td class="al"></td><td>Breaks polylines only at vertices farther than a set distance from both neighbors (default 40). Type S to change it.</td></tr>
+</tbody></table>
+<h3 id="join-and-reshape">JOIN AND RESHAPE</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">MPJ</td><td class="al"></td><td>Joins any number of separate chains in one selection wherever endpoints meet. Single lines and arcs are converted to polylines.</td></tr>
+<tr><td class="cmd">MPJC</td><td class="al"></td><td>Like MPJ, but only joins through a junction when the angle is 150 degrees or flatter, so sharp corners stay separate.</td></tr>
+<tr><td class="cmd">JOINRIGHTANGLES</td><td class="al">JRA</td><td>Joins open polylines whose ends meet at 90 degrees, within a tolerance (default 5). Type S to change it.</td></tr>
+<tr><td class="cmd">MPM</td><td class="al"></td><td>Converts selected lines and arcs to polylines without joining them.</td></tr>
+<tr><td class="cmd">SHARPCORNERS</td><td class="al">SHCRN</td><td>Replaces small curved corners between straight runs with a sharp corner. Type S to set the radius limits.</td></tr>
+<tr><td class="cmd">CURVETOSTRAIGHT</td><td class="al">CR2S</td><td>Straightens the curved segment of a polyline nearest the point you pick.</td></tr>
+<tr><td class="cmd">NEWLENGTH</td><td class="al"></td><td>Changes the length of straight two-point polylines, keeping their midpoint.</td></tr>
+<tr><td class="cmd">PLDIVIDE</td><td class="al">PDIV</td><td>Divides a straight two-point polyline into a number of equal pieces.</td></tr>
+<tr><td class="cmd">CHORD</td><td class="al"></td><td>Replaces each selected open polyline with a straight polyline from its start to its end.</td></tr>
+<tr><td class="cmd">MIDPOINTCONNECT</td><td class="al">MDPC</td><td>Draws one polyline through the midpoints of selected two-point polylines, ordered left to right.</td></tr>
+<tr><td class="cmd">RNDCAP</td><td class="al">CAP</td><td>Joins the open ends of two lines or polylines with a tangent half-circle and makes one polyline.</td></tr>
+</tbody></table>
+<h3 id="offset-and-outline">OFFSET AND OUTLINE</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">TWINOFFSET</td><td class="al">TWOFF</td><td>Draws lines parallel to a picked baseline, on one or both sides. Pre-selected lines are offset at once.</td></tr>
+<tr><td class="cmd">DELOFFSET</td><td class="al">DOFF</td><td>Runs the standard OFFSET command with Erase source set to Yes.</td></tr>
+<tr><td class="cmd">DLOFFCFG</td><td class="al"></td><td>Sets whether DELOFFSET results stay on the source layer or go to the current layer.</td></tr>
+<tr><td class="cmd">BOXBOUND</td><td class="al"></td><td>Draws a rectangle around a selection, offset outward by a set distance.</td></tr>
+<tr><td class="cmd">BOXBOUNDCFG</td><td class="al"></td><td>Sets the box alignment (UCS or World) and default offset.</td></tr>
+<tr><td class="cmd">VP2PL</td><td class="al"></td><td>Traces a selected viewport (rectangular or polyline-clipped) as a closed polyline, and can copy it into model space.</td></tr>
+<tr><td class="cmd">COPYINPLACE</td><td class="al">CIP</td><td>Copies the selection in place, puts the copies on the current layer and brings them to the front.</td></tr>
+</tbody></table>
+<h3 id="blocks">BLOCKS</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">BLKZERO</td><td class="al">B0</td><td>Makes a block from the selection on layer 0, with every object inside set to ByBlock color. Pick the base point, or type N to name the block.</td></tr>
+<tr><td class="cmd">EZBLKZERO</td><td class="al">EZBZ</td><td>Same as BLKZERO with the base point chosen for you: a dominant circle center, an outer corner, or the center snapped to the geometry.</td></tr>
+<tr><td class="cmd">BN0</td><td class="al"></td><td>Like BLKZERO, but objects keep their own layers and colors inside the block.</td></tr>
+<tr><td class="cmd">DYNROTBLOCK</td><td class="al">DRB</td><td>Makes a named block with a rotation parameter so every insert has a rotation grip.</td></tr>
+<tr><td class="cmd">COLBBB</td><td class="al">BBB</td><td>Sets everything inside a selected block definition to ByBlock color. Every insert updates.</td></tr>
+<tr><td class="cmd">CB</td><td class="al"></td><td>Copies a selected block reference under a new block name, so it can be edited without changing the other inserts.</td></tr>
+<tr><td class="cmd">RB</td><td class="al"></td><td>Gives a selected block reference its own new definition in place, without copying.</td></tr>
+<tr><td class="cmd">BLKXP</td><td class="al"></td><td>Explodes blocks and nested blocks, deletes outline curves, and converts hatches to solid fill.</td></tr>
+</tbody></table>
+</div></section>
+<section class="band" id="examples"><div class="wrap"><h2>EXAMPLES</h2>
+<h3>BREAK CROSSING LINEWORK INTO PIECES</h3><ol class="ex"><li>Type BRKALL.</li><li>Select the lines and polylines that cross each other, then press Enter.</li><li>Each object is now split at every crossing, ready to trim or delete.</li></ol>
+<h3>MAKE A CLEAN SYMBOL BLOCK</h3><ol class="ex"><li>Draw the symbol.</li><li>Type BLKZERO and select it.</li><li>Pick the base point, or type N to name the block first. The block is on layer 0 with ByBlock color, so it takes the color of the layer you insert it on.</li></ol>
+<h3>JOIN MANY SHORT SEGMENTS</h3><ol class="ex"><li>Type MPJ.</li><li>Select everything. Chains whose ends touch become one polyline each.</li></ol>
+</div></section>
+<section class="band" id="uses"><div class="wrap"><h2>GOOD USES</h2><ul class="plain"><li>Break crossing linework at every intersection so each piece can be trimmed or deleted.</li><li>Split an outline at its corners into separate edges.</li><li>Join hundreds of short segments into clean polylines in one pick.</li><li>Build a symbol as a block on layer 0 with ByBlock color in two clicks.</li><li>Explode a supplier block down to solid fills and lines only.</li></ul>
+<p class="note" style="margin-top:22px">Requires full AutoCAD for Windows. The commands use Visual LISP and ActiveX, which AutoCAD LT does not include. Try new commands on a copy of a drawing first.</p>
+<p style="margin-top:22px"><a href="../index.html#suites">BACK TO ALL SUITES</a></p></div></section></main>
+<footer><div class="wrap">Free to use, change and share. Public domain under the Unlicense, with no warranty. <a href="../LICENSE">LICENSE</a></div></footer>
+</body></html>

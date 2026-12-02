@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EASYLAYER | EASY AUTOLISP TOOLKIT</title>
+<meta name="description" content="Free AutoLISP suites for everyday AutoCAD drafting, each with a guide and a one-file download.">
+<style>
+:root{--ink:#22221F;--chaparral:#2E563B;--manzanita:#6E2B3F;--ct:#CACFC1;--mt:#D8C5C2;--sand:#E2CBA0;--ground:#F6F1E7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Gill Sans MT","Gill Sans",Arial,sans-serif;color:var(--ink);background:var(--ground);line-height:1.5;font-size:17px}
+a{color:var(--manzanita)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+header.top{border-bottom:.75pt solid var(--ink);padding:16px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+header.top .wrap{display:flex;align-items:center;gap:12px;justify-content:space-between}
+header.top .brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+header.top nav a{margin-left:18px;color:var(--ink);text-decoration:none}
+.mark{display:inline-block;width:12px;height:12px;background:var(--manzanita)}
+h1,h2,h3{text-transform:uppercase;font-weight:400;margin:0}
+.hero{padding-top:68px;padding-bottom:52px}
+.hero h1{font-size:clamp(32px,6vw,60px);letter-spacing:.07em;line-height:1.1}
+.tag{margin-top:14px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--chaparral)}
+.lead{max-width:680px;margin-top:24px;font-size:20px}
+.cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;background:var(--ink);color:var(--ground);padding:13px 22px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+section.band{border-top:.75pt solid var(--ink);padding:44px 0}
+h2{font-size:22px;letter-spacing:.14em;color:var(--chaparral);margin-bottom:22px}
+h3{font-size:15px;letter-spacing:.16em;color:var(--manzanita);font-weight:700;margin:28px 0 10px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin:0;padding:0;list-style:none}
+.steps li{border-top:2px solid var(--chaparral);padding-top:12px;font-size:16px}
+.steps b{display:block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--manzanita);margin-bottom:4px}
+.suite{display:grid;grid-template-columns:56px 1fr 220px;gap:26px;padding:30px 0;border-top:1px solid var(--sand);align-items:start}
+.num{font-size:30px;color:var(--manzanita);letter-spacing:.06em;line-height:1.1}
+.suite h3{font-size:26px;letter-spacing:.1em;color:var(--ink);font-weight:400;margin:0}
+.sub{margin:2px 0 12px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--chaparral)}
+.suite p{margin:0 0 10px}
+.meta{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--chaparral)}
+.links{display:flex;flex-direction:column;gap:10px;padding-top:6px}
+.links a{font-size:12px;letter-spacing:.16em;font-weight:700;text-decoration:none;text-transform:uppercase;border-bottom:1px solid var(--manzanita);align-self:flex-start}
+.note{max-width:720px}
+ul.plain{padding-left:20px;max-width:760px}
+ul.plain li{margin-bottom:6px}
+ol.ex{padding-left:22px;max-width:760px}
+ol.ex li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;margin:0 0 8px;font-size:16px}
+th{background:var(--ink);color:var(--ground);text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:10px 12px;vertical-align:middle}
+td{padding:10px 12px;border-bottom:.5pt solid var(--sand);vertical-align:middle}
+td.cmd{font-weight:700;white-space:nowrap}
+td.al{font-size:14px;color:var(--chaparral);white-space:nowrap}
+.toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.toc a{text-decoration:none;border-bottom:1px solid var(--manzanita)}
+footer{border-top:.75pt solid var(--ink);padding:26px 0 60px;font-size:14px;letter-spacing:.04em}
+@media(max-width:820px){.steps{grid-template-columns:1fr 1fr}.suite{grid-template-columns:1fr}.num{display:none}td.al{white-space:normal}}
+@media(max-width:620px){.steps{grid-template-columns:1fr}table,tbody,tr,td{display:block;width:100%!important}thead{display:none}tr{border-bottom:.5pt solid var(--sand);padding:10px 0}td{border:0;padding:2px 0}td.cmd{white-space:normal;word-break:break-word}td.al:empty{display:none}td.al:before{content:"ALIASES  ";font-size:11px;letter-spacing:.14em;color:var(--manzanita)}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html"><span class="mark"></span><span>EASY AUTOLISP TOOLKIT</span></a>
+<nav><a href="../index.html#suites">SUITES</a><a href="../packages/EASY-AUTOLISP-TOOLKIT.zip">DOWNLOAD</a></nav></div></header>
+<main><div class="wrap hero"><h1>EASYLAYER</h1><div class="tag">LAYER TOOLS  ·  12 COMMANDS</div>
+<p class="lead">EASYLAYER handles the layer chores that the Layer Properties Manager makes slow: renaming many layers with a pattern, freezing a set in every viewport, isolating what you are working on, and consolidating near-duplicate layers.</p>
+<div class="cta"><a class="btn" href="../packages/EASYLAYER.zip">DOWNLOAD EASYLAYER</a><a class="btn alt" href="../lisp/EASYLAYER.lsp">VIEW SOURCE</a></div>
+<div class="toc"><a href="#rename">RENAME</a><a href="#freeze-and-thaw">FREEZE AND THAW</a><a href="#isolate">ISOLATE</a><a href="#clean-up">CLEAN UP</a><a href="#examples">EXAMPLES</a><a href="#uses">GOOD USES</a></div></div>
+<section class="band"><div class="wrap"><h2>LOAD IT</h2><ol class="steps">
+<li><b>1. DOWNLOAD</b>Get EASYLAYER.lsp or the package above.</li>
+<li><b>2. LOAD</b>Type APPLOAD, select the file, choose Load.</li>
+<li><b>3. RUN</b>Type EASYLAYER for the menu, or any command name.</li>
+<li><b>4. KEEP IT</b>Add the file to the Startup Suite to load it in every drawing.</li></ol></div></section>
+<section class="band"><div class="wrap"><h2>HOW IT WORKS</h2><ul class="plain"><li>Wildcard prompts take standard patterns. Text with no asterisk is treated as a contains match, so SIGN finds every layer with SIGN anywhere in its name.</li><li>FLAYFREEZE, FLAYTHAW, VPLAYFRZ and VPLAYTHW ask for Wildcard or Select. Wildcard takes typed patterns; Select uses the layers of picked objects.</li><li>Viewport commands act on every viewport of the current layout and need a layout tab to be active.</li><li>LAYCFG holds the pattern lists used by NOPLOTLAYFRZ and LAYCLN. Settings are saved per user.</li><li>LAYCLN changes layers across the whole drawing. Save first. Undo reverses it.</li></ul></div></section>
+<section class="band"><div class="wrap"><h2>COMMANDS</h2>
+<h3 id="rename">RENAME</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">FLAYRENAME</td><td class="al">FLRN, LAYRN</td><td>Renames layers by find and replace. Scope is the layers of a pre-selection, or layers you pick in a dialog. Shows a preview before renaming.</td></tr>
+<tr><td class="cmd">LCAPS</td><td class="al">LAYCAP</td><td>Changes every layer name (except xref layers) to capitals.</td></tr>
+</tbody></table>
+<h3 id="freeze-and-thaw">FREEZE AND THAW</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">FLAYFREEZE</td><td class="al">FLFRZ</td><td>Freezes layers by wildcard or by picking objects. The current layer is skipped.</td></tr>
+<tr><td class="cmd">FLAYTHAW</td><td class="al">FLTHW</td><td>Thaws layers by wildcard or by picking objects.</td></tr>
+<tr><td class="cmd">VPLAYFRZ</td><td class="al">VPLAYFREEZE</td><td>Freezes layers in every viewport of the current layout.</td></tr>
+<tr><td class="cmd">VPLAYTHW</td><td class="al">VPLAYTHAW</td><td>Thaws layers in every viewport of the current layout.</td></tr>
+<tr><td class="cmd">VPLAYTHAWALL</td><td class="al">VPLTA</td><td>Thaws every layer in every viewport of the current layout. No prompts.</td></tr>
+<tr><td class="cmd">NOPLOTLAYFRZ</td><td class="al">NPLF</td><td>Freezes and sets to no-plot every layer matching the freeze patterns in LAYCFG (by default names containing NOPLOT, NPLT, NOPLT, WORKING or FRZ). Layers matching the no-plot-only patterns (by default LAYOUT) are set to no-plot but never frozen.</td></tr>
+</tbody></table>
+<h3 id="isolate">ISOLATE</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">ISOSEL</td><td class="al"></td><td>Freezes or locks every layer except those of the objects you select. Choose Freeze, Unfreeze, Lock or Unlock.</td></tr>
+<tr><td class="cmd">UNISOSEL</td><td class="al"></td><td>Restores exactly the layers the last ISOSEL changed.</td></tr>
+</tbody></table>
+<h3 id="clean-up">CLEAN UP</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">LAYCLN</td><td class="al">LAYCLEAN</td><td>Purges empty layers, merges working layers and standard-prefix pairs (when set in LAYCFG), merges layers whose names differ only by numbers or punctuation, uppercases names, applies the freeze and no-plot patterns in model space and every viewport, and purges again.</td></tr>
+<tr><td class="cmd">LAYCFG</td><td class="al"></td><td>Sets the freeze patterns, no-plot-only patterns, working-layer pattern and preferred keeper, and the standard prefix used by NOPLOTLAYFRZ and LAYCLN.</td></tr>
+</tbody></table>
+</div></section>
+<section class="band" id="examples"><div class="wrap"><h2>EXAMPLES</h2>
+<h3>WORK ON ONE THING WITHOUT THE CLUTTER</h3><ol class="ex"><li>Type ISOSEL and choose Freeze.</li><li>Select the objects you are working on. Every other layer freezes.</li><li>When you are done, type UNISOSEL to put the layers back exactly as they were.</li></ol>
+<h3>FREEZE YOUR WORKING LAYERS BEFORE PLOTTING</h3><ol class="ex"><li>Type LAYCFG, choose Freeze, and enter your patterns, for example *NOPLOT*,*REF*. Choose Done.</li><li>Type NOPLOTLAYFRZ. Matching layers are frozen and set not to plot.</li></ol>
+<h3>RENAME LAYERS TO A NEW STANDARD</h3><ol class="ex"><li>Type FLAYRENAME. Pick the layers, or select objects first to use their layers.</li><li>Enter the text to find and its replacement.</li><li>Check the preview, then confirm.</li></ol>
+</div></section>
+<section class="band" id="uses"><div class="wrap"><h2>GOOD USES</h2><ul class="plain"><li>Rename every layer from one naming standard to another in one pass.</li><li>Freeze construction or reference layers in every viewport before plotting.</li><li>Isolate the layers of one object to work on it, then restore the exact previous state.</li><li>Clean up a drawing received from others that has many near-duplicate layer names.</li></ul>
+<p class="note" style="margin-top:22px">Requires full AutoCAD for Windows. The commands use Visual LISP and ActiveX, which AutoCAD LT does not include. Try new commands on a copy of a drawing first.</p>
+<p style="margin-top:22px"><a href="../index.html#suites">BACK TO ALL SUITES</a></p></div></section></main>
+<footer><div class="wrap">Free to use, change and share. Public domain under the Unlicense, with no warranty. <a href="../LICENSE">LICENSE</a></div></footer>
+</body></html>

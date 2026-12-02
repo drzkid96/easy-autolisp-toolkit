@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EASY AUTOLISP TOOLKIT</title>
+<meta name="description" content="Free AutoLISP suites for everyday AutoCAD drafting, each with a guide and a one-file download.">
+<style>
+:root{--ink:#22221F;--chaparral:#2E563B;--manzanita:#6E2B3F;--ct:#CACFC1;--mt:#D8C5C2;--sand:#E2CBA0;--ground:#F6F1E7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Gill Sans MT","Gill Sans",Arial,sans-serif;color:var(--ink);background:var(--ground);line-height:1.5;font-size:17px}
+a{color:var(--manzanita)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+header.top{border-bottom:.75pt solid var(--ink);padding:16px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+header.top .wrap{display:flex;align-items:center;gap:12px;justify-content:space-between}
+header.top .brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+header.top nav a{margin-left:18px;color:var(--ink);text-decoration:none}
+.mark{display:inline-block;width:12px;height:12px;background:var(--manzanita)}
+h1,h2,h3{text-transform:uppercase;font-weight:400;margin:0}
+.hero{padding-top:68px;padding-bottom:52px}
+.hero h1{font-size:clamp(32px,6vw,60px);letter-spacing:.07em;line-height:1.1}
+.tag{margin-top:14px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--chaparral)}
+.lead{max-width:680px;margin-top:24px;font-size:20px}
+.cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;background:var(--ink);color:var(--ground);padding:13px 22px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+section.band{border-top:.75pt solid var(--ink);padding:44px 0}
+h2{font-size:22px;letter-spacing:.14em;color:var(--chaparral);margin-bottom:22px}
+h3{font-size:15px;letter-spacing:.16em;color:var(--manzanita);font-weight:700;margin:28px 0 10px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin:0;padding:0;list-style:none}
+.steps li{border-top:2px solid var(--chaparral);padding-top:12px;font-size:16px}
+.steps b{display:block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--manzanita);margin-bottom:4px}
+.suite{display:grid;grid-template-columns:56px 1fr 220px;gap:26px;padding:30px 0;border-top:1px solid var(--sand);align-items:start}
+.num{font-size:30px;color:var(--manzanita);letter-spacing:.06em;line-height:1.1}
+.suite h3{font-size:26px;letter-spacing:.1em;color:var(--ink);font-weight:400;margin:0}
+.sub{margin:2px 0 12px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--chaparral)}
+.suite p{margin:0 0 10px}
+.meta{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--chaparral)}
+.links{display:flex;flex-direction:column;gap:10px;padding-top:6px}
+.links a{font-size:12px;letter-spacing:.16em;font-weight:700;text-decoration:none;text-transform:uppercase;border-bottom:1px solid var(--manzanita);align-self:flex-start}
+.note{max-width:720px}
+ul.plain{padding-left:20px;max-width:760px}
+ul.plain li{margin-bottom:6px}
+ol.ex{padding-left:22px;max-width:760px}
+ol.ex li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;margin:0 0 8px;font-size:16px}
+th{background:var(--ink);color:var(--ground);text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:10px 12px;vertical-align:middle}
+td{padding:10px 12px;border-bottom:.5pt solid var(--sand);vertical-align:middle}
+td.cmd{font-weight:700;white-space:nowrap}
+td.al{font-size:14px;color:var(--chaparral);white-space:nowrap}
+.toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.toc a{text-decoration:none;border-bottom:1px solid var(--manzanita)}
+footer{border-top:.75pt solid var(--ink);padding:26px 0 60px;font-size:14px;letter-spacing:.04em}
+@media(max-width:820px){.steps{grid-template-columns:1fr 1fr}.suite{grid-template-columns:1fr}.num{display:none}td.al{white-space:normal}}
+@media(max-width:620px){.steps{grid-template-columns:1fr}table,tbody,tr,td{display:block;width:100%!important}thead{display:none}tr{border-bottom:.5pt solid var(--sand);padding:10px 0}td{border:0;padding:2px 0}td.cmd{white-space:normal;word-break:break-word}td.al:empty{display:none}td.al:before{content:"ALIASES  ";font-size:11px;letter-spacing:.14em;color:var(--manzanita)}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><span class="mark"></span><span>EASY AUTOLISP TOOLKIT</span></a>
+<nav><a href="index.html#suites">SUITES</a><a href="packages/EASY-AUTOLISP-TOOLKIT.zip">DOWNLOAD</a></nav></div></header>
+<main><div class="wrap hero"><h1>EASY AUTOLISP TOOLKIT</h1>
+<div class="tag">8 SUITES  ·  153 COMMANDS FOR EVERYDAY DRAFTING</div>
+<p class="lead">Practical AutoLISP commands that take the repetitive clicks out of drawing work: selecting, editing text and layers, transforming by reference, cleaning up linework, labeling curves and keeping a drawing set in order. Each suite is one file with a plain-language guide. Load one, type its name, and pick from the menu.</p>
+<div class="cta"><a class="btn" href="packages/EASY-AUTOLISP-TOOLKIT.zip">DOWNLOAD ALL SUITES</a><a class="btn alt" href="#suites">BROWSE THE SUITES</a></div></div>
+<section class="band"><div class="wrap"><h2>GET STARTED</h2><ol class="steps">
+<li><b>1. DOWNLOAD</b>Pick a suite below, or take them all.</li>
+<li><b>2. LOAD</b>In AutoCAD, type APPLOAD and choose the .lsp file.</li>
+<li><b>3. RUN</b>Type the suite name for its menu, or any command name.</li>
+<li><b>4. KEEP IT</b>Add the file to the Startup Suite to load it in every drawing.</li></ol>
+<p class="note" style="margin-top:22px">The suites need full AutoCAD for Windows; AutoCAD LT does not run Visual LISP. Every command is listed in its suite's guide with its aliases. Try new commands on a copy of a drawing first, and save before anything that edits in bulk.</p></div></section>
+<section class="band" id="suites"><div class="wrap"><h2>THE SUITES</h2>
+<div class="suite" id="easyselect"><div class="num">01</div>
+<div><h3>EASYSELECT</h3><p class="sub">Selection tools</p><p>Build selection sets by block, dynamic block state, layer, object type, text content, length, width, color, linetype and hatch. These commands only select. They never change the drawing.</p>
+<p class="meta">41 COMMANDS  ·  BLOCKS, ANNOTATION, TEXT SEARCH, GEOMETRY, LAYERS, PROPERTIES, HATCHES, INSPECT</p></div>
+<div class="links"><a href="guides/EASYSELECT.html">READ THE GUIDE</a><a href="packages/EASYSELECT.zip">DOWNLOAD PACKAGE</a><a href="lisp/EASYSELECT.lsp">VIEW SOURCE</a></div></div><div class="suite" id="easytext"><div class="num">02</div>
+<div><h3>EASYTEXT</h3><p class="sub">Text and callout tools</p><p>Rotate, flip, merge, convert and copy text, place REMOVE and INSTALL callouts, add masks, find and replace across drawings, and fit MText to its contents.</p>
+<p class="meta">24 COMMANDS  ·  ROTATE AND FLIP, CONVERT AND MERGE, CALLOUTS, COPY AND EDIT</p></div>
+<div class="links"><a href="guides/EASYTEXT.html">READ THE GUIDE</a><a href="packages/EASYTEXT.zip">DOWNLOAD PACKAGE</a><a href="lisp/EASYTEXT.lsp">VIEW SOURCE</a></div></div><div class="suite" id="easylayer"><div class="num">03</div>
+<div><h3>EASYLAYER</h3><p class="sub">Layer tools</p><p>Rename, freeze and thaw layers by wildcard or selection, freeze and thaw in viewports, isolate layers, uppercase names, and clean up duplicate and working layers.</p>
+<p class="meta">12 COMMANDS  ·  RENAME, FREEZE AND THAW, ISOLATE, CLEAN UP</p></div>
+<div class="links"><a href="guides/EASYLAYER.html">READ THE GUIDE</a><a href="packages/EASYLAYER.zip">DOWNLOAD PACKAGE</a><a href="lisp/EASYLAYER.lsp">VIEW SOURCE</a></div></div><div class="suite" id="easytransform"><div class="num">04</div>
+<div><h3>EASYTRANSFORM</h3><p class="sub">Transform by reference</p><p>Scale, rotate and move by picked reference points, and scale images or underlays to real-world size.</p>
+<p class="meta">5 COMMANDS  ·  SCALE AND ROTATE, IMAGES</p></div>
+<div class="links"><a href="guides/EASYTRANSFORM.html">READ THE GUIDE</a><a href="packages/EASYTRANSFORM.zip">DOWNLOAD PACKAGE</a><a href="lisp/EASYTRANSFORM.lsp">VIEW SOURCE</a></div></div><div class="suite" id="easyedit"><div class="num">05</div>
+<div><h3>EASYEDIT</h3><p class="sub">Geometry editing</p><p>Break, join, split, divide and resize polylines, build offset helpers, and create, copy and manage blocks.</p>
+<p class="meta">34 COMMANDS  ·  BREAK, JOIN AND RESHAPE, OFFSET AND OUTLINE, BLOCKS</p></div>
+<div class="links"><a href="guides/EASYEDIT.html">READ THE GUIDE</a><a href="packages/EASYEDIT.zip">DOWNLOAD PACKAGE</a><a href="lisp/EASYEDIT.lsp">VIEW SOURCE</a></div></div><div class="suite" id="easycreate"><div class="num">06</div>
+<div><h3>EASYCREATE</h3><p class="sub">Geometry creation</p><p>Draw guidelines and cross-lines, diagonal hatch marks, edge-pair connectors, dashed pieces and reverse curves as real linework.</p>
+<p class="meta">8 COMMANDS  ·  LINES, CURVES</p></div>
+<div class="links"><a href="guides/EASYCREATE.html">READ THE GUIDE</a><a href="packages/EASYCREATE.zip">DOWNLOAD PACKAGE</a><a href="lisp/EASYCREATE.lsp">VIEW SOURCE</a></div></div><div class="suite" id="easyanno"><div class="num">07</div>
+<div><h3>EASYANNO</h3><p class="sub">Labels and dimensions</p><p>Label arc radii, report arc lengths, tick curve endpoints, and place aligned dimensions with arrows and taper callouts.</p>
+<p class="meta">12 COMMANDS  ·  RADIUS LABELS, DIMENSIONS</p></div>
+<div class="links"><a href="guides/EASYANNO.html">READ THE GUIDE</a><a href="packages/EASYANNO.zip">DOWNLOAD PACKAGE</a><a href="lisp/EASYANNO.lsp">VIEW SOURCE</a></div></div><div class="suite" id="easyworkflow"><div class="num">08</div>
+<div><h3>EASYWORKFLOW</h3><p class="sub">Workflow tools</p><p>Reload xrefs, clean up and save a drawing in one step, reset the UCS and view, lock viewports, set plot styles, export layouts, list a sheet set, export quantities and reload your LISP files.</p>
+<p class="meta">17 COMMANDS  ·  XREFS, VIEW AND UCS, VIEWPORTS AND SHEETS, DRAWING, LISP</p></div>
+<div class="links"><a href="guides/EASYWORKFLOW.html">READ THE GUIDE</a><a href="packages/EASYWORKFLOW.zip">DOWNLOAD PACKAGE</a><a href="lisp/EASYWORKFLOW.lsp">VIEW SOURCE</a></div></div></div></section></main>
+<footer><div class="wrap">Free to use, change and share. Public domain under the Unlicense, with no warranty. <a href="LICENSE">LICENSE</a></div></footer>
+</body></html>

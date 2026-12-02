@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EASYWORKFLOW | EASY AUTOLISP TOOLKIT</title>
+<meta name="description" content="Free AutoLISP suites for everyday AutoCAD drafting, each with a guide and a one-file download.">
+<style>
+:root{--ink:#22221F;--chaparral:#2E563B;--manzanita:#6E2B3F;--ct:#CACFC1;--mt:#D8C5C2;--sand:#E2CBA0;--ground:#F6F1E7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Gill Sans MT","Gill Sans",Arial,sans-serif;color:var(--ink);background:var(--ground);line-height:1.5;font-size:17px}
+a{color:var(--manzanita)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+header.top{border-bottom:.75pt solid var(--ink);padding:16px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+header.top .wrap{display:flex;align-items:center;gap:12px;justify-content:space-between}
+header.top .brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+header.top nav a{margin-left:18px;color:var(--ink);text-decoration:none}
+.mark{display:inline-block;width:12px;height:12px;background:var(--manzanita)}
+h1,h2,h3{text-transform:uppercase;font-weight:400;margin:0}
+.hero{padding-top:68px;padding-bottom:52px}
+.hero h1{font-size:clamp(32px,6vw,60px);letter-spacing:.07em;line-height:1.1}
+.tag{margin-top:14px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--chaparral)}
+.lead{max-width:680px;margin-top:24px;font-size:20px}
+.cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;background:var(--ink);color:var(--ground);padding:13px 22px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+section.band{border-top:.75pt solid var(--ink);padding:44px 0}
+h2{font-size:22px;letter-spacing:.14em;color:var(--chaparral);margin-bottom:22px}
+h3{font-size:15px;letter-spacing:.16em;color:var(--manzanita);font-weight:700;margin:28px 0 10px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin:0;padding:0;list-style:none}
+.steps li{border-top:2px solid var(--chaparral);padding-top:12px;font-size:16px}
+.steps b{display:block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--manzanita);margin-bottom:4px}
+.suite{display:grid;grid-template-columns:56px 1fr 220px;gap:26px;padding:30px 0;border-top:1px solid var(--sand);align-items:start}
+.num{font-size:30px;color:var(--manzanita);letter-spacing:.06em;line-height:1.1}
+.suite h3{font-size:26px;letter-spacing:.1em;color:var(--ink);font-weight:400;margin:0}
+.sub{margin:2px 0 12px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--chaparral)}
+.suite p{margin:0 0 10px}
+.meta{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--chaparral)}
+.links{display:flex;flex-direction:column;gap:10px;padding-top:6px}
+.links a{font-size:12px;letter-spacing:.16em;font-weight:700;text-decoration:none;text-transform:uppercase;border-bottom:1px solid var(--manzanita);align-self:flex-start}
+.note{max-width:720px}
+ul.plain{padding-left:20px;max-width:760px}
+ul.plain li{margin-bottom:6px}
+ol.ex{padding-left:22px;max-width:760px}
+ol.ex li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;margin:0 0 8px;font-size:16px}
+th{background:var(--ink);color:var(--ground);text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:10px 12px;vertical-align:middle}
+td{padding:10px 12px;border-bottom:.5pt solid var(--sand);vertical-align:middle}
+td.cmd{font-weight:700;white-space:nowrap}
+td.al{font-size:14px;color:var(--chaparral);white-space:nowrap}
+.toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.toc a{text-decoration:none;border-bottom:1px solid var(--manzanita)}
+footer{border-top:.75pt solid var(--ink);padding:26px 0 60px;font-size:14px;letter-spacing:.04em}
+@media(max-width:820px){.steps{grid-template-columns:1fr 1fr}.suite{grid-template-columns:1fr}.num{display:none}td.al{white-space:normal}}
+@media(max-width:620px){.steps{grid-template-columns:1fr}table,tbody,tr,td{display:block;width:100%!important}thead{display:none}tr{border-bottom:.5pt solid var(--sand);padding:10px 0}td{border:0;padding:2px 0}td.cmd{white-space:normal;word-break:break-word}td.al:empty{display:none}td.al:before{content:"ALIASES  ";font-size:11px;letter-spacing:.14em;color:var(--manzanita)}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html"><span class="mark"></span><span>EASY AUTOLISP TOOLKIT</span></a>
+<nav><a href="../index.html#suites">SUITES</a><a href="../packages/EASY-AUTOLISP-TOOLKIT.zip">DOWNLOAD</a></nav></div></header>
+<main><div class="wrap hero"><h1>EASYWORKFLOW</h1><div class="tag">WORKFLOW TOOLS  ·  17 COMMANDS</div>
+<p class="lead">EASYWORKFLOW collects the housekeeping that surrounds drafting: keeping xrefs current, resetting the view, locking viewports, preparing sheets, exporting quantities, and reloading routines while you develop them.</p>
+<div class="cta"><a class="btn" href="../packages/EASYWORKFLOW.zip">DOWNLOAD EASYWORKFLOW</a><a class="btn alt" href="../lisp/EASYWORKFLOW.lsp">VIEW SOURCE</a></div>
+<div class="toc"><a href="#xrefs">XREFS</a><a href="#view-and-ucs">VIEW AND UCS</a><a href="#viewports-and-sheets">VIEWPORTS AND SHEETS</a><a href="#drawing">DRAWING</a><a href="#lisp">LISP</a><a href="#examples">EXAMPLES</a><a href="#uses">GOOD USES</a></div></div>
+<section class="band"><div class="wrap"><h2>LOAD IT</h2><ol class="steps">
+<li><b>1. DOWNLOAD</b>Get EASYWORKFLOW.lsp or the package above.</li>
+<li><b>2. LOAD</b>Type APPLOAD, select the file, choose Load.</li>
+<li><b>3. RUN</b>Type EASYWORKFLOW for the menu, or any command name.</li>
+<li><b>4. KEEP IT</b>Add the file to the Startup Suite to load it in every drawing.</li></ol></div></section>
+<section class="band"><div class="wrap"><h2>HOW IT WORKS</h2><ul class="plain"><li>XRL remembers a saved set of xrefs for each drawing in a small .xrl file beside the drawing. XRLCONFIG edits the set and the save-all option.</li><li>CLEANUP uses the layer tools in EASYLAYER. Load both files.</li><li>LISPY and PSCTB remember their settings per user.</li><li>QTYBASE writes an Excel workbook. Excel is used only to save the final .xlsx; without Excel the workbook is left as an .xml file that Excel opens directly.</li></ul></div></section>
+<section class="band"><div class="wrap"><h2>COMMANDS</h2>
+<h3 id="xrefs">XREFS</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">XRL</td><td class="al"></td><td>Reloads xrefs in the mode set in XRLCONFIG: Saved (the default) reloads the saved set, Select lets you pick from a numbered list, Quick reloads all. Open xref drawings with unsaved changes are saved first when save-all is on. If the saved set is empty, XRLCONFIG opens so you can build it.</td></tr>
+<tr><td class="cmd">XRLA</td><td class="al"></td><td>Reloads every xref immediately. When save-all is on, every open drawing with unsaved changes is saved first.</td></tr>
+<tr><td class="cmd">XRLCONFIG</td><td class="al">XRLCFG</td><td>Sets the XRL mode (Quick, Select or Saved), adds or removes xrefs in the saved set, and turns save-all on or off. The saved set is stored in a .xrl file beside the drawing.</td></tr>
+</tbody></table>
+<h3 id="view-and-ucs">VIEW AND UCS</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">CPLAN</td><td class="al"></td><td>Sets a UCS from an origin and X direction picked on screen, switches to plan view and keeps your zoom.</td></tr>
+<tr><td class="cmd">CWORLD</td><td class="al">CWCS</td><td>Returns to the World UCS and plan view without zooming far out.</td></tr>
+<tr><td class="cmd">BOXVIEW</td><td class="al"></td><td>Pick a rectangular polyline. BOXVIEW aligns a UCS to its bottom edge, zooms to it, saves a named view with that UCS, and returns you to your previous view. Repeats until Enter. Type S for settings.</td></tr>
+</tbody></table>
+<h3 id="viewports-and-sheets">VIEWPORTS AND SHEETS</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">VPL</td><td class="al"></td><td>Locks one selected viewport.</td></tr>
+<tr><td class="cmd">VPU</td><td class="al"></td><td>Unlocks one selected viewport.</td></tr>
+<tr><td class="cmd">VPLA</td><td class="al"></td><td>Locks every viewport in the drawing and reports the count.</td></tr>
+<tr><td class="cmd">VPUA</td><td class="al"></td><td>Unlocks every viewport in the drawing and reports the count.</td></tr>
+<tr><td class="cmd">PSCTB</td><td class="al"></td><td>Assigns one plot style table to every layout, including Model. Remembers the last table used.</td></tr>
+<tr><td class="cmd">EXPLAYALL</td><td class="al">ELA</td><td>Exports each paper space layout to its own drawing in a Layouts folder beside the current drawing.</td></tr>
+<tr><td class="cmd">DSTTREE</td><td class="al"></td><td>Reads a sheet set (.dst) and writes a text tree of its drawings with each sheet number and title. Read-only.</td></tr>
+</tbody></table>
+<h3 id="drawing">DRAWING</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">CLEANUP</td><td class="al"></td><td>One pass: saves open drawings (if save-all is on), reloads every xref, saves, consolidates layers (as LAYCLN), uppercases layer names, applies freeze and no-plot patterns, audits and purges. Reports everything it changed.</td></tr>
+<tr><td class="cmd">QTYBASE</td><td class="al"></td><td>Writes an Excel workbook of raw totals by layer and object type: lengths, areas, block counts with attributes and dynamic states, text, multileaders, dimensions, and a content count across types.</td></tr>
+</tbody></table>
+<h3 id="lisp">LISP</h3><table><thead><tr><th style="width:24%">COMMAND</th><th style="width:20%">ALIASES</th><th>WHAT IT DOES</th></tr></thead><tbody>
+<tr><td class="cmd">LISPY</td><td class="al">RELOADLISP</td><td>Loads every .lsp file in your folder saved within the last few hours, newest first, and lists each with its age.</td></tr>
+<tr><td class="cmd">LISPYCFG</td><td class="al"></td><td>Sets the LISP folder, look-back hours, subfolder scanning, skipped folders, name filter and save-after-reload.</td></tr>
+</tbody></table>
+</div></section>
+<section class="band" id="examples"><div class="wrap"><h2>EXAMPLES</h2>
+<h3>SET UP ONE-COMMAND XREF RELOADS</h3><ol class="ex"><li>Type XRLCONFIG, choose Set, and pick the xrefs you reload most.</li><li>From then on, type XRL. Those xrefs reload, after their open drawings are saved.</li></ol>
+<h3>START A QUANTITY ESTIMATE</h3><ol class="ex"><li>Type QTYBASE and press Enter to read all of model space.</li><li>Choose where to save the workbook.</li><li>Open it. Filter the SUMMARY tab by layer, or use LINEWORK, HATCHES and BLOCKS for detail.</li></ol>
+<h3>RELOAD ROUTINES WHILE YOU EDIT THEM</h3><ol class="ex"><li>Type LISPYCFG, choose Folder, and pick any file in your LISP folder. Choose Done.</li><li>Edit and save a routine, then type LISPY. Every file saved in the last 12 hours reloads.</li></ol>
+</div></section>
+<section class="band" id="uses"><div class="wrap"><h2>GOOD USES</h2><ul class="plain"><li>Reload just the xrefs you care about, after saving the drawings they come from.</li><li>Run one command at the end of the day to reload, consolidate layers, audit, purge and save.</li><li>Square the UCS and view to a sheet frame so you can draft along it, then save that as a named view.</li><li>Export a raw quantity workbook of every layer, block, hatch and text string as the start of a cost estimate.</li><li>Reload the routines you just edited without retyping paths in APPLOAD.</li></ul>
+<p class="note" style="margin-top:22px">Requires full AutoCAD for Windows. The commands use Visual LISP and ActiveX, which AutoCAD LT does not include. Try new commands on a copy of a drawing first.</p>
+<p style="margin-top:22px"><a href="../index.html#suites">BACK TO ALL SUITES</a></p></div></section></main>
+<footer><div class="wrap">Free to use, change and share. Public domain under the Unlicense, with no warranty. <a href="../LICENSE">LICENSE</a></div></footer>
+</body></html>
