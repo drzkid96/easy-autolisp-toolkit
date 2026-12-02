@@ -5,8 +5,8 @@
 ;;;
 ;;; COMMANDS (aliases in brackets)
 ;;;   SCALE AND ROTATE
-;;;     RSCALE [RSC] - Scale by reference
-;;;     RROT [RRT, RREF] - Rotate by reference
+;;;     RSCALE [RSC] - Scale by picked reference
+;;;     RROT [RREF, RRT] - Rotate by picked reference
 ;;;     MRROT [MRR] - Move, then rotate by reference
 ;;;   IMAGES
 ;;;     IMGSC [IMGSCALE] - Scale to real size from a known length
@@ -334,20 +334,20 @@
 )
 
 (defun c:RSC () (c:RSCALE))
-(defun c:RRT () (c:RROT))
 (defun c:RREF () (c:RROT))
+(defun c:RRT () (c:RROT))
 (defun c:MRR () (c:MRROT))
 (defun c:IMGSCALE () (c:IMGSC))
 
 (defun c:EASYTRANSFORM ( / cmds aliases kw n hit)
   (setq cmds '("RSCALE" "RROT" "MRROT" "IMGSC" "IMGSR"))
-  (setq aliases '(("RSC" . "RSCALE") ("RRT" . "RROT") ("RREF" . "RROT") ("MRR" . "MRROT") ("IMGSCALE" . "IMGSC")))
+  (setq aliases '(("RSC" . "RSCALE") ("RREF" . "RROT") ("RRT" . "RROT") ("MRR" . "MRROT") ("IMGSCALE" . "IMGSC")))
   (princ "\n==================================================================")
   (princ "\n EASYTRANSFORM  |  TRANSFORM BY REFERENCE")
   (princ "\n==================================================================")
   (princ "\n SCALE AND ROTATE")
-  (princ "\n    1  RSCALE .. Scale by reference")
-  (princ "\n    2  RROT .... Rotate by reference")
+  (princ "\n    1  RSCALE .. Scale by picked reference")
+  (princ "\n    2  RROT .... Rotate by picked reference")
   (princ "\n    3  MRROT ... Move, then rotate by reference")
   (princ "\n IMAGES")
   (princ "\n    4  IMGSC ... Scale to real size from a known length")

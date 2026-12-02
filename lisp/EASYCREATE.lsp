@@ -1,7 +1,7 @@
 ;;; EASYCREATE.lsp
 ;;;
-;;; Draw guidelines and cross-lines, diagonal hatch marks, edge-pair
-;;; connectors, dashed pieces and reverse curves as real linework.
+;;; Draw guidelines and cross-lines, diagonal hatch marks, dashed
+;;; pieces and reverse curves as real linework.
 ;;;
 ;;; COMMANDS (aliases in brackets)
 ;;;   LINES
@@ -647,7 +647,7 @@
   (setq old-cmdecho (getvar "CMDECHO"))
   (setvar "CMDECHO" 0)
 
-  (princ "\nDWY - select broad window of candidate edge-line LINE/LWPOLYLINE entities: ")
+  (princ "\nDWY - select broad window of candidate driveway edge-line LINE/LWPOLYLINE entities: ")
   (setq ss (ssget (list (cons 0 "LINE,LWPOLYLINE"))))
 
   (if (not ss)

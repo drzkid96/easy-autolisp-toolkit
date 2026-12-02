@@ -2,9 +2,9 @@
 
 **LAYER TOOLS**
 
-EASYLAYER handles the layer chores that the Layer Properties Manager makes slow: renaming many layers with a pattern, freezing a set in every viewport, isolating what you are working on, and consolidating near-duplicate layers.
+EASYLAYER handles the layer chores that the Layer Properties Manager makes slow: renaming many layers with a pattern, freezing a set in every viewport, and keeping working layers off the plot.
 
-12 commands. Type `EASYLAYER` (or `EASYLYR`) in AutoCAD for a numbered menu of all of them, then enter a number or a command name.
+9 commands. Type `EASYLAYER` (or `EASYLYR`) in AutoCAD for a numbered menu of all of them, then enter a number or a command name.
 
 ## LOAD IT
 
@@ -17,50 +17,133 @@ EASYLAYER handles the layer chores that the Layer Properties Manager makes slow:
 - Wildcard prompts take standard patterns. Text with no asterisk is treated as a contains match, so SIGN finds every layer with SIGN anywhere in its name.
 - FLAYFREEZE, FLAYTHAW, VPLAYFRZ and VPLAYTHW ask for Wildcard or Select. Wildcard takes typed patterns; Select uses the layers of picked objects.
 - Viewport commands act on every viewport of the current layout and need a layout tab to be active.
-- LAYCFG holds the pattern lists used by NOPLOTLAYFRZ and LAYCLN. Settings are saved per user.
-- LAYCLN changes layers across the whole drawing. Save first. Undo reverses it.
+- LAYCFG holds the pattern lists used by NOPLOTLAYFRZ. Settings are saved per user.
 
 ## COMMANDS
 
+Each command is also available on its own as COMMAND.lsp, with only the code that command needs. The animation beside each command shows the drawing before and after.
+
 ### RENAME
 
-| Command | Aliases | What it does |
-|---|---|---|
-| **FLAYRENAME** | FLRN, LAYRN | Renames layers by find and replace. Scope is the layers of a pre-selection, or layers you pick in a dialog. Shows a preview before renaming. |
-| **LCAPS** | LAYCAP | Changes every layer name (except xref layers) to capitals. |
+#### FLAYRENAME  (FLRN, LAYRN)
+
+![FLAYRENAME: Rename layers by find and replace](images/FLAYRENAME.gif)
+
+**Rename layers by find and replace.** Renames layers by find and replace. The layers are those of a pre-selection, or ones you pick in a dialog. A preview lists every new name before anything changes.
+
+Use it to:
+
+- Swap a layer prefix to move a drawing to a new standard.
+- Fix a misspelled word across every layer that uses it.
+- Rename a consultant's layers to match yours before merging.
+
+#### LCAPS  (LAYCAP)
+
+![LCAPS: Uppercase every layer name](images/LCAPS.gif)
+
+**Uppercase every layer name.** Changes every layer name, except xref layers, to capitals.
+
+Use it to:
+
+- Make layer names consistent before merging drawings.
+- Meet a standard that requires uppercase names.
+- Clean up mixed-case names from different sources.
 
 ### FREEZE AND THAW
 
-| Command | Aliases | What it does |
-|---|---|---|
-| **FLAYFREEZE** | FLFRZ | Freezes layers by wildcard or by picking objects. The current layer is skipped. |
-| **FLAYTHAW** | FLTHW | Thaws layers by wildcard or by picking objects. |
-| **VPLAYFRZ** | VPLAYFREEZE | Freezes layers in every viewport of the current layout. |
-| **VPLAYTHW** | VPLAYTHAW | Thaws layers in every viewport of the current layout. |
-| **VPLAYTHAWALL** | VPLTA | Thaws every layer in every viewport of the current layout. No prompts. |
-| **NOPLOTLAYFRZ** | NPLF | Freezes and sets to no-plot every layer matching the freeze patterns in LAYCFG (by default names containing NOPLOT, NPLT, NOPLT, WORKING or FRZ). Layers matching the no-plot-only patterns (by default LAYOUT) are set to no-plot but never frozen. |
+#### FLAYFREEZE  (FLFRZ)
 
-### ISOLATE
+![FLAYFREEZE: Freeze layers](images/FLAYFREEZE.gif)
 
-| Command | Aliases | What it does |
-|---|---|---|
-| **ISOSEL** | &nbsp; | Freezes or locks every layer except those of the objects you select. Choose Freeze, Unfreeze, Lock or Unlock. |
-| **UNISOSEL** | &nbsp; | Restores exactly the layers the last ISOSEL changed. |
+**Freeze layers.** Freezes layers by wildcard or by picking objects. The current layer is skipped.
 
-### CLEAN UP
+Use it to:
 
-| Command | Aliases | What it does |
-|---|---|---|
-| **LAYCLN** | LAYCLEAN | Purges empty layers, merges working layers and standard-prefix pairs (when set in LAYCFG), merges layers whose names differ only by numbers or punctuation, uppercases names, applies the freeze and no-plot patterns in model space and every viewport, and purges again. |
-| **LAYCFG** | &nbsp; | Sets the freeze patterns, no-plot-only patterns, working-layer pattern and preferred keeper, and the standard prefix used by NOPLOTLAYFRZ and LAYCLN. |
+- Freeze every *TEXT* layer in one step to check linework.
+- Freeze the layers of a few picked objects to clear the view.
+- Freeze all reference layers with a pattern such as *REF*.
+
+#### FLAYTHAW  (FLTHW)
+
+![FLAYTHAW: Thaw layers](images/FLAYTHAW.gif)
+
+**Thaw layers.** Thaws layers by wildcard or by picking objects.
+
+Use it to:
+
+- Thaw the same set back by pattern.
+- Bring back one group of layers without opening the Layer manager.
+- Thaw layers by picking objects in an xref.
+
+#### VPLAYFRZ  (VPLAYFREEZE)
+
+![VPLAYFRZ: Freeze in all viewports](images/VPLAYFRZ.gif)
+
+**Freeze in all viewports.** Freezes layers in every viewport of the current layout, by wildcard or by picking objects.
+
+Use it to:
+
+- Hide reference layers in every viewport of a sheet at once.
+- Freeze annotation from another sheet scale in all viewports.
+- Clean up a layout without visiting each viewport.
+
+#### VPLAYTHW  (VPLAYTHAW)
+
+![VPLAYTHW: Thaw in all viewports](images/VPLAYTHW.gif)
+
+**Thaw in all viewports.** Thaws layers in every viewport of the current layout.
+
+Use it to:
+
+- Show those layers again across the sheet.
+- Undo a viewport freeze without opening each viewport.
+- Bring back a layer that was frozen in some viewports only.
+
+#### VPLAYTHAWALL  (VPLTA)
+
+![VPLAYTHAWALL: Thaw every layer in all viewports](images/VPLAYTHAWALL.gif)
+
+**Thaw every layer in all viewports.** Thaws every layer in every viewport of the current layout, with no prompts.
+
+Use it to:
+
+- Reset a layout whose viewports have collected freezes over time.
+- Start a sheet over before setting new viewport freezes.
+- Find a missing object that was hidden in one viewport.
+
+#### NOPLOTLAYFRZ  (NPLF)
+
+![NOPLOTLAYFRZ: Freeze and no-plot working layers](images/NOPLOTLAYFRZ.gif)
+
+**Freeze and no-plot working layers.** Freezes and sets to no-plot every layer matching the freeze patterns in LAYCFG, by default names containing NOPLOT, NPLT, NOPLT, WORKING or FRZ. Layers matching the no-plot-only patterns, by default LAYOUT, are set to no-plot but never frozen.
+
+Use it to:
+
+- Make sure working layers never plot, run before every submittal.
+- Hide construction layers in one step.
+- Apply the office plot rule to drawings from other people.
+
+### SETTINGS
+
+#### LAYCFG
+
+![LAYCFG: Layer pattern settings](images/LAYCFG.gif)
+
+**Layer pattern settings.** Sets the freeze patterns and no-plot-only patterns used by NOPLOTLAYFRZ. Settings are saved for your Windows user.
+
+Use it to:
+
+- Set your office layer patterns once.
+- Add a project-specific working layer pattern.
+- Reset to the defaults when patterns get muddled.
 
 ## EXAMPLES
 
-### WORK ON ONE THING WITHOUT THE CLUTTER
+### HIDE REFERENCE LAYERS ON A SHEET
 
-1. Type ISOSEL and choose Freeze.
-2. Select the objects you are working on. Every other layer freezes.
-3. When you are done, type UNISOSEL to put the layers back exactly as they were.
+1. Open the layout tab.
+2. Type VPLAYFRZ, choose Wildcard and enter a pattern such as *REF*.
+3. Those layers freeze in every viewport on the sheet. VPLAYTHW brings them back.
 
 ### FREEZE YOUR WORKING LAYERS BEFORE PLOTTING
 
@@ -77,8 +160,7 @@ EASYLAYER handles the layer chores that the Layer Properties Manager makes slow:
 
 - Rename every layer from one naming standard to another in one pass.
 - Freeze construction or reference layers in every viewport before plotting.
-- Isolate the layers of one object to work on it, then restore the exact previous state.
-- Clean up a drawing received from others that has many near-duplicate layer names.
+- Freeze working and reference layers before every plot.
 
 ## REQUIREMENTS
 
