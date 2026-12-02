@@ -36,17 +36,7 @@ Use it to:
 - Draw cross-section cut lines along a corridor.
 - Mark fixed offsets from a reference line.
 
-#### GDLCFG
-
-![GDLCFG: GDL settings](images/GDLCFG.gif)
-
-**GDL settings.** Sets GDL direction, count, spacing, cross-line length, colors and markers.
-
-Use it to:
-
-- Set your usual spacing, count and length once.
-- Switch between one-sided and two-sided cross-lines.
-- Turn markers on for layout and off for final linework.
+**Settings: GDLCFG.** Sets GDL direction, count, spacing, cross-line length, colors and markers.
 
 #### GORE
 
@@ -60,17 +50,7 @@ Use it to:
 - Draw chevrons in a buffer zone.
 - Mark a no-parking area with diagonal lines.
 
-#### GORECFG
-
-![GORECFG: GORE settings](images/GORECFG.gif)
-
-**GORE settings.** Sets the mark angle, length, spacing, extension to edges and the minimum extension kept.
-
-Use it to:
-
-- Set your usual angle and spacing once.
-- Switch between fixed-length and edge-to-edge marks.
-- Match a standard detail's hatch spacing.
+**Settings: GORECFG.** Sets the mark angle, length, spacing, extension to edges and the minimum extension kept.
 
 #### PLDASH
 
@@ -84,17 +64,7 @@ Use it to:
 - Make dashes that can be edited one by one.
 - Draw a lane line pattern as real geometry for a rendering.
 
-#### PLDASHCFG
-
-![PLDASHCFG: PLDASH settings](images/PLDASHCFG.gif)
-
-**PLDASH settings.** Sets the dash and gap lengths for PLDASH.
-
-Use it to:
-
-- Set your dash and gap once.
-- Switch between a short skip pattern and a long one.
-- Match a standard marking pattern.
+**Settings: PLDASHCFG.** Sets the dash and gap lengths for PLDASH.
 
 #### DWY
 

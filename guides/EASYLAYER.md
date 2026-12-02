@@ -123,19 +123,9 @@ Use it to:
 - Hide construction layers in one step.
 - Apply the office plot rule to drawings from other people.
 
+**Settings: LAYCFG.** Sets the freeze patterns and no-plot-only patterns used by NOPLOTLAYFRZ. Settings are saved for your Windows user.
+
 ### SETTINGS
-
-#### LAYCFG
-
-![LAYCFG: Layer pattern settings](images/LAYCFG.gif)
-
-**Layer pattern settings.** Sets the freeze patterns and no-plot-only patterns used by NOPLOTLAYFRZ. Settings are saved for your Windows user.
-
-Use it to:
-
-- Set your office layer patterns once.
-- Add a project-specific working layer pattern.
-- Reset to the defaults when patterns get muddled.
 
 ## EXAMPLES
 

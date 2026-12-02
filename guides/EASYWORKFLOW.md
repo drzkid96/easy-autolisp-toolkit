@@ -36,6 +36,8 @@ Use it to:
 - Save and reload a base map you are editing in another tab.
 - Keep heavy xrefs out of routine reloads.
 
+**Settings: XRLCONFIG.** Sets the XRL mode (Quick, Select or Saved), adds or removes xrefs in the saved set, and turns save-all on or off. The saved set is kept in a .xrl file beside the drawing.
+
 #### XRLA
 
 ![XRLA: Reload all xrefs, no prompt](images/XRLA.gif)
@@ -48,17 +50,7 @@ Use it to:
 - Refresh all backgrounds after a team update.
 - Reload in one command after editing several xrefs.
 
-#### XRLCONFIG  (XRLCFG)
-
-![XRLCONFIG: Xref reload settings](images/XRLCONFIG.gif)
-
-**Xref reload settings.** Sets the XRL mode (Quick, Select or Saved), adds or removes xrefs in the saved set, and turns save-all on or off. The saved set is kept in a .xrl file beside the drawing.
-
-Use it to:
-
-- Build the saved set once per drawing.
-- Switch to Select mode for occasional picks.
-- Turn save-all off when other people have the xrefs open.
+**Settings: XRLCONFIG.** Sets the XRL mode (Quick, Select or Saved), adds or removes xrefs in the saved set, and turns save-all on or off. The saved set is kept in a .xrl file beside the drawing.
 
 #### XRESETLAYERS  (XREFRESET)
 
@@ -222,6 +214,8 @@ Use it to:
 - Push xref backgrounds behind your own drawing.
 - Clean up draw order after pasting from another drawing.
 
+**Settings: D2BCFG.** Sets the filter used by D2B, D2F and IMGD2B: a list of object types such as HATCH,IMAGE, whether xrefs are included, and wildcard names for the xrefs. Settings last for the AutoCAD session.
+
 #### D2F
 
 ![D2F: Bring to front by type](images/D2F.gif)
@@ -234,17 +228,7 @@ Use it to:
 - Put new linework above a background.
 - Fix labels hidden under hatches.
 
-#### D2BCFG
-
-![D2BCFG: D2B and D2F filter](images/D2BCFG.gif)
-
-**D2B and D2F filter.** Sets the filter used by D2B, D2F and IMGD2B: a list of object types such as HATCH,IMAGE, whether xrefs are included, and wildcard names for the xrefs. Settings last for the AutoCAD session.
-
-Use it to:
-
-- Limit D2B to hatches and solids.
-- Include only aerial or survey xrefs by name.
-- Reset the filter so D2B acts on everything.
+**Settings: D2BCFG.** Sets the filter used by D2B, D2F and IMGD2B: a list of object types such as HATCH,IMAGE, whether xrefs are included, and wildcard names for the xrefs. Settings last for the AutoCAD session.
 
 #### IMGD2B
 
@@ -257,6 +241,8 @@ Use it to:
 - Put aerials and scanned plans behind the drawing.
 - Push PDF underlays back after attaching them.
 - Fix draw order in drawings that collect images over time.
+
+**Settings: D2BCFG.** Sets the filter used by D2B, D2F and IMGD2B: a list of object types such as HATCH,IMAGE, whether xrefs are included, and wildcard names for the xrefs. Settings last for the AutoCAD session.
 
 ### QUANTITIES
 
@@ -286,17 +272,7 @@ Use it to:
 - Reload a set of routines after a change in one command.
 - See which files you changed today.
 
-#### LISPYCFG
-
-![LISPYCFG: LISPY settings](images/LISPYCFG.gif)
-
-**LISPY settings.** Sets the LISP folder, look-back hours, subfolder scanning, folders to skip, a name filter and whether to save after reloading.
-
-Use it to:
-
-- Set your LISP folder once.
-- Widen the look-back window after a long session.
-- Skip archive folders.
+**Settings: LISPYCFG.** Sets the LISP folder, look-back hours, subfolder scanning, folders to skip, a name filter and whether to save after reloading.
 
 ## EXAMPLES
 

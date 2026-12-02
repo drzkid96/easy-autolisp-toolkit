@@ -36,6 +36,8 @@ Use it to:
 - Label curves along a whole corridor.
 - Relabel after a design change.
 
+**Settings: RADCFG.** Settings for RADTAG, RADPICK and XRADPICK: minimum and maximum radius, minimum arc length, radii to skip, placement and text style.
+
 #### RADPICK
 
 ![RADPICK: Label one radius](images/RADPICK.gif)
@@ -47,6 +49,8 @@ Use it to:
 - Add one missing radius label after RADTAG.
 - Label a short curve that RADTAG filtered out.
 - Place labels one at a time on a crowded plan.
+
+**Settings: RADCFG.** Settings for RADTAG, RADPICK and XRADPICK: minimum and maximum radius, minimum arc length, radii to skip, placement and text style.
 
 #### XRADPICK
 
@@ -60,6 +64,8 @@ Use it to:
 - Label arcs inside a block.
 - Annotate a consultant's linework from your own drawing.
 
+**Settings: RADCFG.** Settings for RADTAG, RADPICK and XRADPICK: minimum and maximum radius, minimum arc length, radii to skip, placement and text style.
+
 #### RADLEN
 
 ![RADLEN: Report arc lengths](images/RADLEN.gif)
@@ -71,18 +77,6 @@ Use it to:
 - Decide the minimum arc length to label before running RADTAG.
 - Find tiny arcs left over from fillets.
 - Check curve lengths quickly.
-
-#### RADCFG
-
-![RADCFG: Radius label settings](images/RADCFG.gif)
-
-**Radius label settings.** Settings for RADTAG, RADPICK and XRADPICK: minimum and maximum radius, minimum arc length, radii to skip, placement and text style.
-
-Use it to:
-
-- Set your label format and filters once.
-- Skip standard radii you do not want labeled.
-- Change label placement for a crowded plan.
 
 #### RADTICK
 
@@ -110,6 +104,8 @@ Use it to:
 - Dimension a taper and label its ratio, such as 10:1.
 - Dimension lane widths across a section quickly.
 
+**Settings: DCCFG.** Sets the dimension offset and taper tolerance for DCOMBO and DTAPER.
+
 #### DTAPER
 
 ![DTAPER: Taper dimension](images/DTAPER.gif)
@@ -122,17 +118,7 @@ Use it to:
 - Check the ratio of an existing taper.
 - Label lane shifts on a striping plan.
 
-#### DCCFG
-
-![DCCFG: Dimension settings](images/DCCFG.gif)
-
-**Dimension settings.** Sets the dimension offset and taper tolerance for DCOMBO and DTAPER.
-
-Use it to:
-
-- Set your offset and taper tolerance once.
-- Change the offset for a different plot scale.
-- Tighten the tolerance for exact ratios.
+**Settings: DCCFG.** Sets the dimension offset and taper tolerance for DCOMBO and DTAPER.
 
 ## EXAMPLES
 

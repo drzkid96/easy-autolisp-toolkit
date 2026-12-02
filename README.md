@@ -1,6 +1,6 @@
 # EASY AUTOLISP TOOLKIT
 
-8 AutoLISP suites with 141 commands for everyday AutoCAD drafting. Each suite is one `.lsp` file. Load it, type the suite name, and pick from the menu, or type any command directly.
+8 AutoLISP suites with 129 commands for everyday AutoCAD drafting. Each suite is one `.lsp` file. Load it, type the suite name, and pick from the menu, or type any command directly.
 
 **Website:** the `index.html` in this repository, published with GitHub Pages.
 

@@ -280,17 +280,7 @@ Use it to:
 - Make a viewport outline around a detail.
 - Box an area for a callout cloud or match line.
 
-#### BOXBOUNDCFG
-
-![BOXBOUNDCFG: BOXBOUND settings](images/BOXBOUNDCFG.gif)
-
-**BOXBOUND settings.** Sets the box alignment (current UCS or World) and the default offset for BOXBOUND.
-
-Use it to:
-
-- Set your usual clearance once.
-- Align boxes to a rotated UCS.
-- Switch back to World alignment.
+**Settings: BOXBOUNDCFG.** Sets the box alignment (current UCS or World) and the default offset for BOXBOUND.
 
 #### VP2PL
 
@@ -328,17 +318,7 @@ Use it to:
 - Prepare wide polylines for software that ignores polyline width.
 - Get the true edges of a wide path to dimension or offset from.
 
-#### PLOUTLINECFG
-
-![PLOUTLINECFG: PLOUTLINE settings](images/PLOUTLINECFG.gif)
-
-**PLOUTLINE settings.** Sets whether PLOUTLINE keeps the original wide polylines or erases them after outlining. Keep is the default.
-
-Use it to:
-
-- Keep the originals while you check the outlines.
-- Switch to Erase once you trust the result.
-- Set it once per session to match how you work.
+**Settings: PLOUTLINECFG.** Sets whether PLOUTLINE keeps the original wide polylines or erases them after outlining. Keep is the default.
 
 ### BLOCKS
 

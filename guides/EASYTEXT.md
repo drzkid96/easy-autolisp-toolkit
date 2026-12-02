@@ -85,6 +85,8 @@ Use it to:
 - Join the lines of a general note that arrived as separate text.
 - Gather scattered labels into one note for a legend.
 
+**Settings: TXTMRGCFG.** Sets whether TXTMRG and TXTMRGROT keep or delete the original text after merging.
+
 #### TXTMRGROT  (TXTMR)
 
 ![TXTMRGROT: Merge text, then rotate](images/TXTMRGROT.gif)
@@ -97,17 +99,7 @@ Use it to:
 - Build a rotated callout along an angled edge.
 - Combine labels on a rotated view in one step.
 
-#### TXTMRGCFG
-
-![TXTMRGCFG: TXTMRG settings](images/TXTMRGCFG.gif)
-
-**TXTMRG settings.** Sets whether TXTMRG and TXTMRGROT keep or delete the original text after merging.
-
-Use it to:
-
-- Keep originals while you test, then switch to delete once you trust the result.
-- Set it once to match how you work.
-- Delete sources automatically when cleaning up converted drawings.
+**Settings: TXTMRGCFG.** Sets whether TXTMRG and TXTMRGROT keep or delete the original text after merging.
 
 #### TXT2DIM  (T2D)
 
